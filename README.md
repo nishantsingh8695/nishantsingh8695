@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**nishantsingh8695/nishantsingh8695** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Nishant Singh 👋
 
-Here are some ideas to get you started:
+### Aspiring DevOps Engineer | AWS | Terraform | Docker | Kubernetes | Jenkins
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm building my career in DevOps Engineering with a background in monitoring, operations, and production support.
+
+### 🛠️ Technical Skills
+- **Cloud:** AWS (EC2, S3, VPC, IAM, ALB)
+- **IaC:** Terraform
+- **Containers:** Docker
+- **Orchestration:** Kubernetes
+- **CI/CD:** Jenkins
+- **Configuration Management:** Ansible
+- **Version Control:** Git & GitHub
+- **OS:** Linux, Windows
+- **Scripting:** Python, PowerShell
+
+### 🚀 Projects
+- AWS Infrastructure Automation using Terraform
+- Kubernetes Application Deployment
+- Docker Containerization using Nginx
+- Jenkins CI/CD Pipeline
+- Blue-Green Deployment using Kubernetes
+
+### 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/nishant-singh-520819212/
+- GitHub: https://github.com/nishantsingh8695
+- Email: ns16534@gmail.com
